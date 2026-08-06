@@ -1,4 +1,4 @@
-Composition Formats in TableMaker
+##  Composition Formats in TableMaker
 * Single Letter Code
 ```
 p - Phosphate
@@ -15,7 +15,7 @@ s - Sulfate
 ```
 * Byonic Encoding
 ```
-HexNAc
+HexNAc - HexNAc
 Hex - Hex
 Fuc - Fuc
 dHex - dHex
@@ -34,6 +34,22 @@ Sodium -  Not supported
 Byonic Example: HexNAc(2)Hex(2)Fuc(1)
 
 * ProteinProspector Encoding
+```
+      // proteinprospector to WURCS composition mapping
+		prospectorMapping.put("Fuc", "Fuc");
+		prospectorMapping.put("Galactosyl", "Gal");
+		prospectorMapping.put("galactosyl", "Gal");
+		prospectorMapping.put("HexNAc", "HexNAc");
+		prospectorMapping.put("Glucosyl", "Glc");
+		prospectorMapping.put("Phospho", "P");
+		prospectorMapping.put("Sulfo", "S");
+		prospectorMapping.put("NeuAc", "Neu5Ac");
+		prospectorMapping.put("NeuGc", "Neu5Gc");
+		prospectorMapping.put("Hex", "Hex");
+		prospectorMapping.put("Xyl", "Xyl");
+		prospectorMapping.put("Ac", "Ac");
+```
+
 * GlycoGenius Encoding
 ```
 keys are glycogenius, values are WURCS equiavalents
@@ -49,7 +65,7 @@ keys are glycogenius, values are WURCS equiavalents
 		glycoGeniusMapping.put("X", "Xyl");
 		glycoGeniusMapping.put("UA", "HexA");
 ```
-Composition Conversion
+## Composition Conversion
 
 Repository for converting composition strings to WURCS: https://gitlab.com/glycoinfo/glycompconverter
 
